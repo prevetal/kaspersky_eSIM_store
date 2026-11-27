@@ -1,0 +1,148 @@
+@media print,
+(max-width: 1023px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --font_size_xxl: 22px;
+        --font_size_xl: 20px;
+        --font_size_title: 44px;
+        --outside_gap: 96px;
+    }
+
+
+    .swiper-button-next,
+    .swiper-button-prev
+    {
+        --swiper-navigation-sides-offset: calc(var(--inner_gap) * -1);
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        margin-bottom: var(--outside_gap);
+
+
+        .data
+        {
+            gap: var(--inner_gap);
+
+            width: 360px;
+        }
+
+
+        .logo
+        {
+            img
+            {
+                width: 160px;
+                height: 67px;
+            }
+        }
+
+
+        .qr
+        {
+            display: none;
+        }
+
+
+        .store_links
+        {
+            display: flex;
+        }
+
+
+        .image
+        {
+            left: calc(50% - 10px);
+
+            width: 440px;
+        }
+
+
+        .bg
+        {
+            top: -60px;
+            left: calc(50% - 88px);
+
+            width: 616px;
+            max-width: none;
+        }
+    }
+
+
+
+    /*------------
+        Prizes
+    ------------*/
+    .prizes
+    {
+        .tabs
+        {
+            .btn
+            {
+                padding-block: var(--inner_gap_s);
+                padding-inline: var(--block_padding_s);
+            }
+        }
+
+
+        .panel
+        {
+            padding: var(--inner_gap);
+        }
+
+
+        .super
+        {
+            gap: var(--inner_gap_s);
+        }
+
+
+        .prize
+        {
+            gap: var(--inner_gap_s);
+
+
+            .title
+            {
+                font-size: var(--font_size_l);
+                line-height: calc(100% + 6px);
+            }
+        }
+    }
+
+
+
+    /*---------------------
+        How participate
+    ---------------------*/
+    .how_participate
+    {
+        .swiper-pagination
+        {
+            display: flex;
+        }
+    }
+
+
+
+    /*--------------
+        Partners
+    --------------*/
+    .partners
+    {
+        .grid_row
+        {
+            --gap_x: var(--inner_gap);
+            --gap_y: var(--inner_gap);
+        }
+    }
+}

@@ -1,0 +1,34 @@
+/*-----------
+    Fonts
+-----------*/
+@font-face
+{
+    font-family: 'Kaspersky Sans Display';
+    font-weight: normal;
+    font-style: normal;
+
+    font-display: swap;
+    src: url('../fonts/KasperskySansDisplay-Rg.woff2') format('woff2');
+}
+
+
+@font-face
+{
+    font-family: 'Kaspersky Sans Display';
+    font-weight: 500;
+    font-style: normal;
+
+    font-display: swap;
+    src: url('../fonts/KasperskySansDisplay-Md.woff2') format('woff2');
+}
+
+
+@font-face
+{
+    font-family: 'Kaspersky Sans Display';
+    font-weight: 600;
+    font-style: normal;
+
+    font-display: swap;
+    src: url('../fonts/KasperskySansDisplay-SmBd.woff2') format('woff2');
+}

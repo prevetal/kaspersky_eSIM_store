@@ -1,0 +1,394 @@
+@media (max-width: 767px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --cont_padding: 20px;
+        --font_size_xxl: 20px;
+        --font_size_xl: 16px;
+        --font_size_title: 32px;
+        --block_head_offset: 24px;
+    }
+
+
+    .swiper-button-next,
+    .swiper-button-prev
+    {
+        --swiper-navigation-size: 40px;
+    }
+
+
+    .wrap
+    {
+        background: linear-gradient(119.06deg, rgba(61, 232, 202, 0) 79.4%, rgba(93, 218, 215, .25) 85.21%, rgba(125, 204, 229, .5) 91.02%, rgba(156, 190, 242, .75) 96.82%, #bcb0ff 102.63%), var(--bg);
+
+
+        .glow
+        {
+            .plate
+            {
+                bottom: -460px;
+
+                display: block;
+            }
+
+
+            .left,
+            .right,
+            .bottom
+            {
+                display: none;
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Block head
+    ----------------*/
+    .block_head
+    {
+        gap: var(--inner_gap_s);
+
+
+        .title
+        {
+            line-height: 112%;
+        }
+
+
+        .desc
+        {
+            line-height: 150%;
+        }
+
+
+        .promo_tag
+        {
+            padding-block: var(--inner_gap_xxs);
+            padding-inline: var(--inner_gap_m);
+
+            font-size: var(--font_size_l);
+            line-height: 100%;
+            letter-spacing: 1px;
+
+            white-space: nowrap;
+
+            box-shadow: 2px 2px 0 var(--yellow_shadow_color);
+        }
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        padding-top: 0;
+
+
+        .cont
+        {
+            position: static;
+        }
+
+
+        .logo
+        {
+            position: absolute;
+            z-index: 3;
+            top: var(--cont_padding);
+            left: var(--cont_padding);
+
+
+            img
+            {
+                width: 134px;
+                height: 56px;
+            }
+        }
+
+
+        .image
+        {
+            position: relative;
+            top: auto;
+            left: auto;
+
+            width: auto;
+            max-width: none;
+            margin-inline: calc(var(--cont_padding) * -1);
+            margin-bottom: 29px;
+
+            aspect-ratio: 393 / 550;
+        }
+
+
+        .data
+        {
+            position: relative;
+            z-index: 3;
+
+            gap: var(--inner_gap);
+
+            width: auto;
+        }
+
+
+        .title
+        {
+            margin-bottom: -8px;
+
+            line-height: 112%;
+        }
+
+
+        .desc
+        {
+            line-height: 120%;
+        }
+
+
+        .store_links
+        {
+            overflow-x: auto;
+            flex-wrap: nowrap;
+
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+
+            scroll-padding-inline: var(--cont_padding);
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none;
+
+
+            &::-webkit-scrollbar
+            {
+                display: none;
+            }
+
+
+            a
+            {
+                flex-shrink: 0;
+
+                scroll-snap-align: start;
+            }
+        }
+
+
+        .bg
+        {
+            top: 0;
+            left: 0;
+
+            width: 100%;
+
+            aspect-ratio: 393 / 782;
+        }
+    }
+
+
+
+    /*------------
+        Prizes
+    ------------*/
+    .prizes
+    {
+        .tabs
+        {
+            .btn
+            {
+                padding-block: var(--inner_gap_xs);
+                padding-inline: var(--inner_gap_m);
+            }
+        }
+
+
+        .panel
+        {
+            padding: var(--inner_gap_s);
+        }
+
+
+        .super
+        {
+            flex-direction: column;
+            gap: var(--inner_gap);
+
+
+            .prize
+            {
+                flex: none;
+
+                width: 100%;
+            }
+        }
+
+
+        .prize
+        {
+            .title
+            {
+                font-size: var(--font_size);
+                line-height: calc(100% + 8px);
+            }
+
+
+            &.weekly
+            {
+                .title
+                {
+                    font-size: var(--font_size);
+                    line-height: calc(100% + 8px);
+                }
+            }
+        }
+
+
+        .swiper-button-prev,
+        .swiper-button-next
+        {
+            display: none;
+        }
+
+
+        .swiper-pagination
+        {
+            margin-top: var(--inner_gap);
+        }
+    }
+
+
+
+    /*---------------------
+        How participate
+    ---------------------*/
+    .how_participate
+    {
+        .item
+        {
+            .image
+            {
+                margin-bottom: var(--inner_gap_xxs);
+            }
+
+
+            .title
+            {
+                font-size: var(--font_size);
+                line-height: calc(100% + 8px);
+            }
+
+
+            .desc
+            {
+                font-size: var(--font_size_xs);
+                line-height: calc(100% + 6px);
+            }
+        }
+    }
+
+
+
+    /*------------
+        Rating
+    ------------*/
+    .rating
+    {
+        .row
+        {
+            gap: var(--inner_gap_s);
+        }
+    }
+
+
+
+    /*---------
+        FAQ
+    ---------*/
+    .faq
+    {
+        .accordion
+        {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+
+        .accordion_item
+        {
+            &:nth-last-child(-n + 2)
+            {
+                border-bottom: none;
+            }
+
+
+            &:last-child
+            {
+                border-bottom: 1px solid var(--bg_grey);
+            }
+        }
+
+
+        .top
+        {
+            gap: var(--inner_gap_s);
+        }
+
+
+        .hidden
+        {
+            padding-right: 52px;
+        }
+    }
+
+
+
+    /*--------------
+        Partners
+    --------------*/
+    .partners
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+
+
+        .item
+        {
+            padding-inline: var(--inner_gap_s);
+
+
+            img
+            {
+                width: auto;
+                max-height: 40px;
+            }
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .row
+        {
+            flex-direction: column;
+            justify-content: center;
+        }
+
+
+        .links
+        {
+            flex-direction: column;
+        }
+    }
+}

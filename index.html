@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+
+		<!-- Adapting the page for mobile devices -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+		<!-- Prohibition of phone number recognition -->
+		<meta name="format-detection" content="telephone=no">
+
+		<!-- Page title -->
+		<title>Заголовок страницы</title>
+
+		<!-- Meta description -->
+		<meta name="description" content="">
+
+		<!-- Changing the color of the mobile browser panel -->
+		<meta name="msapplication-TileColor" content="#29CCB1">
+		<meta name="theme-color" content="#29CCB1">
+
+		<!-- Preloading the main font -->
+		<link rel="preload" href="fonts/KasperskySansDisplay-Rg.woff2" as="font" type="font/woff2" crossorigin>
+		<link rel="preload" href="fonts/KasperskySansDisplay-Md.woff2" as="font" type="font/woff2" crossorigin>
+		<link rel="preload" href="fonts/KasperskySansDisplay-SmBd.woff2" as="font" type="font/woff2" crossorigin>
+
+		<!-- Connecting style files -->
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/swiper-bundle.min.css">
+		<link rel="stylesheet" href="css/swiper.css">
+		<link rel="stylesheet" href="css/styles.css">
+		<link rel="stylesheet" href="css/fonts.css">
+
+		<link rel="stylesheet" href="css/response_1279.css" media="print, (max-width: 1279px)">
+		<link rel="stylesheet" href="css/response_1023.css" media="print, (max-width: 1023px)">
+		<link rel="stylesheet" href="css/response_767.css" media="print, (max-width: 767px)">
+	</head>
+
+	<body>
+		<div class="wrap">
+			<main class="main">
+				<section class="first_section">
+					<div class="cont">
+						<div class="logo">
+							<img src="images/logo.svg" alt="">
+						</div>
+
+						<picture class="image">
+							<source srcset="images/tmp/first_section_img_mob.webp" media="(max-width: 767px)">
+
+							<img src="images/tmp/first_section_img.webp" alt="" class="cover" decoding="async" fetchpriority="high">
+						</picture>
+
+						<div class="data">
+							<h1 class="title">Приглашайте друзей — и выигрывайте путешествие мечты!</h1>
+
+							<div class="desc">
+								<p>200 000 ₽ на путешествие для двоих и другие подарки</p>
+							</div>
+
+							<div class="qr">
+								<div class="text">Отсканируйте QR-код, чтобы скачать приложение</div>
+
+								<div class="code">
+									<img src="images/tmp/first_section_qr.webp" alt="" decoding="async">
+								</div>
+							</div>
+
+							<div class="store_links">
+								<a href="/">
+									<div class="icon">
+										<svg><use href="images/sprite.svg#ic_apple"></use></svg>
+									</div>
+
+									<div class="text">
+										<div class="label">Загрузите</div>
+
+										<div class="name">App Store</div>
+									</div>
+								</a>
+
+								<a href="/">
+									<div class="icon google_play">
+										<img src="images/ic_google_play.svg" alt="" loading="lazy">
+									</div>
+
+									<div class="text">
+										<div class="label">Доступно в</div>
+
+										<div class="name">Google Play</div>
+									</div>
+								</a>
+
+								<a href="/">
+									<div class="icon rustore">
+										<img src="images/ic_rustore.svg" alt="" loading="lazy">
+									</div>
+
+									<div class="text">
+										<div class="label">Доступно в</div>
+
+										<div class="name">RuStore</div>
+									</div>
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<picture class="bg">
+						<source srcset="images/first_section_bg_mob.webp" media="(max-width: 767px)">
+
+						<img src="images/first_section_bg.webp" alt="" decoding="async">
+					</picture>
+				</section>
+
+
+				<section class="prizes block tabs_container">
+					<div class="cont">
+						<div class="block_head">
+							<div class="promo_tag">Суперпризы в феврале!</div>
+
+							<h2 class="title">Призы каждый месяц</h2>
+						</div>
+
+						<div class="tabs">
+							<button type="button" class="btn active">
+								<span>Суперпризы</span>
+							</button>
+
+							<button type="button" class="btn">
+								<span>Еженедельные</span>
+							</button>
+						</div>
+
+						<div class="panel">
+							<div class="tab_content active">
+								<div class="super">
+									<div class="prize">
+										<picture class="image">
+											<img src="images/tmp/prizes_super1.webp" alt="" class="cover" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">Сертификат на путешествие для двоих номиналом 200 000 ₽</div>
+									</div>
+
+									<div class="prize">
+										<picture class="image">
+											<img src="images/tmp/prizes_super2.webp" alt="" class="cover" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">Dyson V15, grey</div>
+									</div>
+
+									<div class="prize">
+										<picture class="image">
+											<img src="images/tmp/prizes_super3.webp" alt="" class="cover" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">iPhone 17 Pro, 256Gb, silver</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="tab_content">
+								<div class="swiper">
+									<div class="swiper-wrapper">
+										<div class="swiper-slide">
+											<div class="prize weekly">
+												<picture class="image">
+													<img src="images/tmp/prizes_weekly1.webp" alt="" class="cover" loading="lazy" decoding="async">
+												</picture>
+
+												<div class="title">Подарочный сертификат Флаувау</div>
+											</div>
+										</div>
+
+										<div class="swiper-slide">
+											<div class="prize weekly">
+												<picture class="image">
+													<img src="images/tmp/prizes_weekly2.webp" alt="" class="cover" loading="lazy" decoding="async">
+												</picture>
+
+												<div class="title">WINK на 12 месяцев</div>
+											</div>
+										</div>
+
+										<div class="swiper-slide">
+											<div class="prize weekly">
+												<picture class="image">
+													<img src="images/tmp/prizes_weekly3.webp" alt="" class="cover" loading="lazy" decoding="async">
+												</picture>
+
+												<div class="title">WINK на 6 месяцев</div>
+											</div>
+										</div>
+
+										<div class="swiper-slide">
+											<div class="prize weekly">
+												<picture class="image">
+													<img src="images/tmp/prizes_weekly4.webp" alt="" class="cover" loading="lazy" decoding="async">
+												</picture>
+
+												<div class="title">«Плати по миру»</div>
+											</div>
+										</div>
+
+										<div class="swiper-slide">
+											<div class="prize weekly">
+												<picture class="image">
+													<img src="images/tmp/prizes_weekly5.webp" alt="" class="cover" loading="lazy" decoding="async">
+												</picture>
+
+												<div class="title">Kaspersky Tag</div>
+											</div>
+										</div>
+
+										<div class="swiper-slide">
+											<div class="prize weekly">
+												<picture class="image">
+													<img src="images/tmp/prizes_weekly6.webp" alt="" class="cover" loading="lazy" decoding="async">
+												</picture>
+
+												<div class="title">Kaspersky Premium</div>
+											</div>
+										</div>
+
+										<div class="swiper-slide">
+											<div class="prize weekly">
+												<picture class="image">
+													<img src="images/tmp/prizes_weekly7.webp" alt="" class="cover" loading="lazy" decoding="async">
+												</picture>
+
+												<div class="title">Ваучер eSIM Store</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<button type="button" class="swiper-button-prev">
+									<svg class="icon"><use href="images/sprite.svg#ic_arrow"></use></svg>
+								</button>
+
+								<button type="button" class="swiper-button-next">
+									<svg class="icon"><use href="images/sprite.svg#ic_arrow"></use></svg>
+								</button>
+
+								<div class="swiper-pagination"></div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="how_participate block">
+					<div class="cont">
+						<div class="block_head">
+							<h2 class="title">Как участвовать?</h2>
+
+							<div class="desc">
+								<p>Сроки проведения конкурса<br> с 25 ноября 2026 по 25 февраля 2027</p>
+							</div>
+						</div>
+
+						<div class="swiper">
+							<div class="swiper-wrapper">
+								<div class="swiper-slide">
+									<div class="item">
+										<picture class="image">
+											<img src="images/tmp/how_participate1.webp" alt="" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">Купите eSIM</div>
+
+										<div class="desc">
+											<p>В приложении Kaspersky eSIM Store или на сайте в личном кабинете</p>
+										</div>
+
+										<button type="button" class="link_btn">Купить</button>
+									</div>
+								</div>
+
+								<div class="swiper-slide">
+									<div class="item">
+										<picture class="image">
+											<img src="images/tmp/how_participate2.webp" alt="" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">Скопируйте ваш реферальный код</div>
+
+										<div class="desc">
+											<p>В личном кабинете</p>
+										</div>
+									</div>
+								</div>
+
+								<div class="swiper-slide">
+									<div class="item">
+										<picture class="image bottom">
+											<img src="images/tmp/how_participate3.webp" alt="" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">Поделитесь с друзьями</div>
+
+										<div class="desc">
+											<p>Отправьте реферальный код любым удобным способом</p>
+										</div>
+									</div>
+								</div>
+
+								<div class="swiper-slide">
+									<div class="item">
+										<picture class="image">
+											<img src="images/tmp/how_participate4.webp" alt="" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">Получите 3€* за применение кода другом</div>
+
+										<div class="desc">
+											<p>Ваш друг получит 3€ на первую покупку eSIM (код можно применить в корзине)</p>
+										</div>
+
+										<div class="note">* начисление бонусов в рублях по курсу ЦБ РФ</div>
+									</div>
+								</div>
+
+								<div class="swiper-slide">
+									<div class="item">
+										<picture class="image">
+											<img src="images/tmp/how_participate5.webp" alt="" loading="lazy" decoding="async">
+										</picture>
+
+										<div class="title">Участвуйте в борьбе за призы</div>
+
+										<div class="desc">
+											<p>Лидеры рейтинга получат призы</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="swiper-pagination"></div>
+					</div>
+				</section>
+
+
+				<section class="rating block">
+					<div class="cont">
+						<div class="block_head">
+							<h2 class="title">Рейтинг</h2>
+						</div>
+
+						<div class="data">
+							<div class="table">
+								<div class="row head">
+									<div>Место</div>
+
+									<div>Покупки друзей</div>
+								</div>
+
+								<div class="row top">
+									<div>1</div>
+
+									<div>46</div>
+								</div>
+
+								<div class="row top">
+									<div>2</div>
+
+									<div>32</div>
+								</div>
+
+								<div class="row">
+									<div>3</div>
+
+									<div>15</div>
+								</div>
+
+								<div class="row">
+									<div>4</div>
+
+									<div>25</div>
+								</div>
+
+								<div class="row">
+									<div>5</div>
+
+									<div>46</div>
+								</div>
+							</div>
+
+							<button type="button" class="more_btn">
+								<span>Загрузить ещё</span>
+
+								<svg class="icon"><use href="images/sprite.svg#ic_plus"></use></svg>
+							</button>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="faq block">
+					<div class="cont">
+						<div class="block_head">
+							<h2 class="title">Вопрос-ответ</h2>
+						</div>
+
+						<div class="accordion">
+							<div class="accordion_item active">
+								<div class="top">
+									<div class="title">Кто является организатором акции?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Организатором акции является компания, осуществляющая её проведение. Подробная информация об организаторе указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Каковы сроки акции?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Кто может принимать участие в акции?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Какие продукты принимают участие в акции?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Где купить E-sim?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Как получить промокод?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Что нужно сделать другу с моим промокодом?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Как я пойму, что друг выполнил условия?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Как я пойму что выиграл?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+
+							<div class="accordion_item">
+								<div class="top">
+									<div class="title">Как я смогу получить приз в случае выигрыша?</div>
+
+									<div class="icon">
+										<svg class="plus"><use href="images/sprite.svg#ic_plus"></use></svg>
+
+										<svg class="minus"><use href="images/sprite.svg#ic_minus"></use></svg>
+									</div>
+								</div>
+
+								<div class="hidden">
+									<p>Подробная информация указана в правилах акции</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="partners block">
+					<div class="cont">
+						<div class="block_head">
+							<h2 class="title">Партнёры</h2>
+						</div>
+
+						<div class="grid_row">
+							<div class="item">
+								<img src="images/partners_kaspersky.svg" alt="" loading="lazy">
+							</div>
+
+							<div class="item">
+								<img src="images/partners_plati_po_miru.svg" alt="" loading="lazy">
+							</div>
+
+							<div class="item">
+								<img src="images/partners_flowwow.svg" alt="" loading="lazy">
+							</div>
+
+							<div class="item">
+								<img src="images/partners_wink.svg" alt="" loading="lazy">
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+
+
+			<footer>
+				<div class="cont">
+					<div class="row">
+						<div class="logo">
+							<img src="images/logo.svg" alt="" loading="lazy">
+						</div>
+
+						<div class="links">
+							<a href="/">
+								<svg class="icon"><use href="images/sprite.svg#ic_globe"></use></svg>
+
+								<span>Сайт Kaspersky</span>
+							</a>
+
+							<a href="/">Правила акции</a>
+
+							<a href="/">Политика конфиденциальности</a>
+						</div>
+
+						<div class="stores">
+							<a href="/">
+								<svg><use href="images/sprite.svg#ic_apple"></use></svg>
+							</a>
+
+							<a href="/" class="google_play">
+								<img src="images/ic_google_play.svg" alt="" loading="lazy">
+							</a>
+
+							<a href="/" class="rustore">
+								<img src="images/ic_rustore.svg" alt="" loading="lazy">
+							</a>
+						</div>
+					</div>
+
+					<div class="disclaimer">
+						<p>Реклама. АО «Лаборатория Касперского», ОГРН 1027739867473, 125212, Россия, Москва, Ленинградское ш., 39А стр. 2. eSIM и сопутствующие услуги предоставляются технологическим партнёром BNESIM Limited. Подробнее об условиях и положениях на https://kasperskyesimstore.com/ru/terms-and-conditions/</p>
+					</div>
+				</div>
+			</footer>
+
+
+			<div class="glow">
+				<picture class="plate">
+					<img src="images/bg_plate.svg" alt="" loading="lazy">
+				</picture>
+
+				<div class="left"></div>
+
+				<div class="right"></div>
+
+				<div class="bottom"></div>
+			</div>
+		</div>
+
+
+		<!-- Connecting script files -->
+		<script src="js/functions.js"></script>
+		<script src="js/swiper-bundle.min.js"></script>
+		<script src="js/scripts.js"></script>
+	</body>
+</html>

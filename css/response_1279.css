@@ -1,0 +1,83 @@
+@media print,
+(max-width: 1279px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --custom_scroll_width: 5px;
+        --custom_scroll_height: 5px;
+        --font_size_xxl: 26px;
+        --font_size_xl: 22px;
+        --font_size_title: 54px;
+        --outside_gap: 112px;
+    }
+
+
+    .swiper-button-next,
+    .swiper-button-prev
+    {
+        --swiper-navigation-sides-offset: calc(var(--block_padding_s) * -1);
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        .data
+        {
+            width: 440px;
+        }
+
+
+        .image
+        {
+            left: calc(50% - 30px);
+
+            width: 600px;
+            max-width: calc(50% + 6px);
+        }
+
+
+        .bg
+        {
+            left: calc(50% - 30px - min(107px, 9vw - 3px));
+
+            width: 840px;
+            max-width: calc(70vw - 25px);
+        }
+    }
+
+
+
+    /*------------
+        Prizes
+    ------------*/
+    .prizes
+    {
+        .tabs
+        {
+            .btn
+            {
+                padding-block: var(--inner_gap_m);
+                padding-inline: var(--block_padding);
+            }
+        }
+
+
+        .panel
+        {
+            padding: var(--block_padding_s);
+        }
+
+
+        .super
+        {
+            gap: var(--inner_gap);
+        }
+    }
+}

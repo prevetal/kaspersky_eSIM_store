@@ -1,0 +1,104 @@
+.swiper-button-next,
+.swiper-button-prev
+{
+    transition: background .2s linear;
+
+    border-radius: 50%;
+    background: var(--bg_primary);
+
+    --swiper-navigation-size: 48px;
+    --swiper-navigation-top-offset: 50%;
+    --swiper-navigation-sides-offset: calc(var(--block_padding) * -1);
+    --swiper-navigation-color: var(--light_color);
+
+
+    .icon
+    {
+        display: block;
+
+        width: 24px;
+        height: auto;
+
+        aspect-ratio: 1 / 1;
+
+
+        .swiper-button-prev &
+        {
+            transform: rotate(180deg);
+        }
+    }
+
+
+    &.swiper-button-disabled
+    {
+        opacity: .5;
+    }
+
+
+    @media (hover: hover) and (pointer: fine)
+    {
+        &:hover
+        {
+            background: var(--primary_hover_color);
+        }
+    }
+}
+
+
+.swiper-pagination
+{
+    position: relative;
+    inset: auto;
+
+    display: flex;
+    align-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--inner_gap);
+
+    margin-top: var(--block_padding_s);
+
+    pointer-events: none;
+
+    --swiper-pagination-bottom: 0;
+    --swiper-pagination-bullet-inactive-color: transparent;
+    --swiper-pagination-bullet-hover-color: var(--bg_light);
+    --swiper-pagination-bullet-active-color: var(--primary_color);
+
+
+    &.swiper-pagination-lock
+    {
+        display: none;
+    }
+
+
+    .swiper-pagination-bullet
+    {
+        transition: background .2s linear;
+        pointer-events: auto;
+
+        border: 1px solid var(--primary_color);
+
+        --swiper-pagination-bullet-height: 8px;
+        --swiper-pagination-bullet-width: 8px;
+        --swiper-pagination-bullet-inactive-opacity: 1;
+        --swiper-pagination-bullet-border-radius: 50%;
+        --swiper-pagination-bullet-horizontal-gap: 0;
+
+
+        @media (hover: hover) and (pointer: fine)
+        {
+            &:hover
+            {
+                background: var(--swiper-pagination-bullet-hover-color);
+            }
+        }
+
+
+        &.active
+        {
+            background: var(--swiper-pagination-bullet-active-color);
+        }
+    }
+}
